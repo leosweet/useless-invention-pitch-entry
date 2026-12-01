@@ -11,6 +11,6 @@ import { join } from "node:path";
 const PITCH =
   "Investors, meet the NapAlarm: an alarm clock that waits until you're finally asleep, then wakes you up to report how well you were sleeping — because rest is far too important to leave unmonitored.";
 
-const outDir = process.env.OUTPUT_DIR ?? "/output";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), PITCH, "utf8");
